@@ -1,0 +1,7 @@
+ICT Concepts
+
+1. Cloud Computing: Cloud computing allows users to store data and access computing services over the internet.
+
+2. Cybersecurity: Cybersecurity protects computers, networks, and digital information from unauthorized access and online threats.
+
+3. Computer Networks: A computer network connects computers and devices so they can share information and resources.
