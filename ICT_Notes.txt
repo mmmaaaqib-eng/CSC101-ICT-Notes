@@ -5,3 +5,11 @@ ICT Concepts
 2. Cybersecurity: Cybersecurity protects computers, networks, and digital information from unauthorized access and online threats.
 
 3. Computer Networks: A computer network connects computers and devices so they can share information and resources.
+
+Everyday Examples
+
+Cloud Computing: Google Drive allows us to store and access files online.
+
+Cybersecurity: Using a strong password helps protect our online accounts.
+
+Computer Networks: Computers connected to the same Wi-Fi network can communicate with each other.
